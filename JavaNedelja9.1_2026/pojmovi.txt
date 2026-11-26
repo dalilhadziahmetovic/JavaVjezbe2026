@@ -1,0 +1,3 @@
+Podrazumijevani;klasa;šablon objekta
+Engleski;variable;named storage
+Španski;casa;lugar donde se viveŠpanski;grgrs;grsg
